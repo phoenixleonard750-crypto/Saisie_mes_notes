@@ -38,4 +38,10 @@
 
     <!-- Commun à plusieurs écrans -->
     <string name="common_annuler">Annuler</string>
+    <!-- Mentions : utilisées par MainActivity -->
+    <string name="mention_insuffisant">Insuffisant</string>
+    <string name="mention_passable">Passable</string>
+    <string name="mention_assez_bien">Assez bien</string>
+    <string name="mention_bien">Bien</string>
+    <string name="mention_tres_bien">Très bien</string>
 </resources>
