@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Espacements : une échelle fixe, pour que tous les écrans restent cohérents -->
+    <dimen name="espace_xs">4dp</dimen>
+    <dimen name="espace_s">8dp</dimen>
+    <dimen name="espace_m">12dp</dimen>
+    <dimen name="espace_l">16dp</dimen>
+    <dimen name="espace_xl">24dp</dimen>
+
+    <!-- Marge à gauche et à droite de chaque écran -->
+    <dimen name="marge_ecran">16dp</dimen>
+
+    <!-- Arrondis des cartes et des pastilles de note -->
+    <dimen name="rayon_carte">12dp</dimen>
+    <dimen name="rayon_pastille">12dp</dimen>
+
+    <!-- Hauteur des boutons pleine largeur -->
+    <dimen name="hauteur_bouton">48dp</dimen>
+
+    <!-- Tailles de texte : sp, pour que le texte suive la taille choisie par l'utilisateur -->
+    <dimen name="texte_titre">22sp</dimen>
+    <dimen name="texte_moyenne">20sp</dimen>
+    <dimen name="texte_corps">16sp</dimen>
+    <dimen name="texte_secondaire">14sp</dimen>
+    <dimen name="texte_petit">12sp</dimen>
+
+</resources>
