@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Écran 2 : formulaire d'ajout d'un cours.
+     Les messages d'erreur sont posés par AddCourseActivity (Java). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    tools:context=".AddCourseActivity">
+
+    <!-- Barre supérieure, avec la flèche retour -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/barre_ajout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/primary"
+        app:navigationContentDescription="@string/add_retour_description"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:title="@string/add_title"
+        app:titleTextColor="@color/on_primary" />
+
+    <!-- Formulaire : défilable, pour rester utilisable quand le clavier est ouvert -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/marge_ecran">
+
+            <!-- Champ 1 : nom du cours -->
+            <TextView
+                android:id="@+id/libelle_nom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:labelFor="@id/saisie_nom"
+                android:text="@string/add_label_nom"
+                android:textColor="@color/on_surface"
+                android:textSize="@dimen/texte_secondaire" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/conteneur_nom"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_xs"
+                app:hintEnabled="false">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/saisie_nom"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/add_hint_nom"
+                    android:inputType="textCapSentences" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Champ 2 : crédits -->
+            <TextView
+                android:id="@+id/libelle_credits"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_l"
+                android:labelFor="@id/saisie_credits"
+                android:text="@string/add_label_credits"
+                android:textColor="@color/on_surface"
+                android:textSize="@dimen/texte_secondaire" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/conteneur_credits"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_xs"
+                app:hintEnabled="false">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/saisie_credits"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/add_hint_credits"
+                    android:inputType="number" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Champ 3 : note sur 20 -->
+            <TextView
+                android:id="@+id/libelle_note"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_l"
+                android:labelFor="@id/saisie_note"
+                android:text="@string/add_label_note"
+                android:textColor="@color/on_surface"
+                android:textSize="@dimen/texte_secondaire" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/conteneur_note"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_xs"
+                app:hintEnabled="false">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/saisie_note"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/add_hint_note"
+                    android:inputType="numberDecimal" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Bouton principal -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bouton_enregistrer"
+                style="@style/Widget.Material3.Button"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/hauteur_bouton"
+                android:layout_marginTop="@dimen/espace_xl"
+                android:text="@string/add_bouton_enregistrer" />
+
+            <!-- Bouton secondaire, sans fond -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bouton_annuler"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/hauteur_bouton"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/espace_s"
+                android:text="@string/common_annuler" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
