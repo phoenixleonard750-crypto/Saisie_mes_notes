@@ -111,6 +111,7 @@
         android:layout_margin="@dimen/marge_ecran"
         android:contentDescription="@string/main_bouton_ajouter_description"
         android:src="@drawable/ic_add"
-        app:backgroundTint="@color/primary" />
+        app:backgroundTint="@color/primary"
+        app:tint="@color/on_primary" />
 
 </FrameLayout>
