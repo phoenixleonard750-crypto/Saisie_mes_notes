@@ -1,9 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Saisie_mes_notes" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+    <!-- Thème de base : clair, sans barre d'action.
+         Notre barre sera une Toolbar dans chaque layout. -->
+    <style name="Base.Theme.Saisie_mes_notes" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Couleurs de marque, reliées à colors.xml -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOutline">@color/outline</item>
+
+        <!-- Fond des écrans -->
+        <item name="android:windowBackground">@color/background</item>
     </style>
 
     <style name="Theme.Saisie_mes_notes" parent="Base.Theme.Saisie_mes_notes" />
+
 </resources>
