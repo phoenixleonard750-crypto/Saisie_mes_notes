@@ -1,19 +1,116 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<!-- Écran 1 : liste des cours, moyenne et bouton « + ».
+     Le layout dessine l'écran ; MainActivity le remplit avec les données. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/background"
     tools:context=".MainActivity">
 
-    <TextView
+    <!-- Contenu principal, de haut en bas -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Barre supérieure -->
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/barre_principale"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/primary"
+            app:title="@string/main_title"
+            app:titleTextColor="@color/on_primary" />
+
+        <!-- Carte de moyenne -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/marge_ecran"
+            android:layout_marginTop="@dimen/marge_ecran"
+            android:layout_marginEnd="@dimen/marge_ecran"
+            android:background="@drawable/bg_carte_moyenne"
+            android:orientation="vertical"
+            android:padding="@dimen/espace_l">
+
+            <TextView
+                android:id="@+id/texte_moyenne"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/main_moyenne_vide"
+                android:textColor="@color/on_primary_container"
+                android:textSize="@dimen/texte_moyenne"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/texte_mention"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espace_xs"
+                android:textColor="@color/on_primary_container"
+                android:textSize="@dimen/texte_secondaire"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+        <!-- Zone de la liste : la liste, ou le message « aucun cours » -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/marge_ecran"
+            android:layout_marginTop="@dimen/espace_m"
+            android:layout_marginEnd="@dimen/marge_ecran">
+
+            <ListView
+                android:id="@+id/liste_cours"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/surface_container_lowest"
+                android:divider="@color/outline_variant"
+                android:dividerHeight="1dp"
+                android:paddingBottom="@dimen/espace_bouton_flottant" />
+
+            <TextView
+                android:id="@+id/texte_liste_vide"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:padding="@dimen/espace_l"
+                android:text="@string/main_liste_vide"
+                android:textColor="@color/secondary"
+                android:textSize="@dimen/texte_secondaire"
+                android:visibility="gone" />
+
+        </FrameLayout>
+
+        <!-- Texte d'aide, affiché seulement quand il y a des cours -->
+        <TextView
+            android:id="@+id/texte_aide"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/espace_s"
+            android:gravity="center"
+            android:text="@string/main_aide_appui_long"
+            android:textColor="@color/secondary"
+            android:textSize="@dimen/texte_petit"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <!-- Bouton flottant « + » en bas à droite -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/bouton_ajouter"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:layout_gravity="bottom|end"
+        android:layout_margin="@dimen/marge_ecran"
+        android:contentDescription="@string/main_bouton_ajouter_description"
+        android:src="@drawable/ic_add"
+        app:backgroundTint="@color/primary" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

@@ -24,5 +24,7 @@
     <dimen name="texte_corps">16sp</dimen>
     <dimen name="texte_secondaire">14sp</dimen>
     <dimen name="texte_petit">12sp</dimen>
+    <!-- Espace réservé en bas de la liste, pour que le bouton « + » ne cache pas le dernier cours -->
+    <dimen name="espace_bouton_flottant">88dp</dimen>
 
 </resources>
