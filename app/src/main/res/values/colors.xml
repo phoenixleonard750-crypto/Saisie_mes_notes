@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Couleurs du design system Stitch « Carnet de notes ».
+         Les noms décrivent le rôle de la couleur, pas sa teinte. -->
+
+    <!-- Couleur principale : barre, boutons, bouton flottant -->
+    <color name="primary">#002453</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Carte de moyenne et pastilles de note -->
+    <color name="primary_container">#D8E2FF</color>
+    <color name="on_primary_container">#002453</color>
+
+    <!-- Texte secondaire -->
+    <color name="secondary">#545E75</color>
+
+    <!-- Fonds et surfaces -->
+    <color name="background">#FAF9FE</color>
+    <color name="surface">#FAF9FE</color>
+    <color name="surface_container_lowest">#FFFFFF</color>
+    <color name="on_surface">#1B1B1F</color>
+
+    <!-- Contours des champs et séparations de liste -->
+    <color name="outline">#747780</color>
+    <color name="outline_variant">#C4C6D1</color>
+
+    <!-- Erreurs -->
+    <color name="error">#BA1A1A</color>
+
+    <!-- Fond assombri derrière la boîte de dialogue -->
+    <color name="scrim">#000000</color>
 </resources>
