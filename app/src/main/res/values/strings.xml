@@ -1,3 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Saisie_mes_notes</string>
+    <!-- Application -->
+    <string name="app_name">Carnet de notes</string>
+
+    <!-- Écran 1 : liste des cours -->
+    <string name="main_title">Carnet de notes</string>
+    <string name="main_moyenne_format">Moyenne pondérée : %1$s / 20</string>
+    <string name="main_moyenne_vide">Moyenne pondérée : --</string>
+    <string name="main_mention_format">Mention : %1$s</string>
+    <string name="main_note_format">%1$s/20</string>
+    <string name="main_liste_vide">Aucun cours enregistré. Appuyez sur + pour ajouter votre premier cours.</string>
+    <string name="main_aide_appui_long">Appui long sur un cours pour le supprimer</string>
+    <string name="main_bouton_ajouter_description">Ajouter un cours</string>
+    <plurals name="main_credits">
+        <item quantity="one">%1$d crédit</item>
+        <item quantity="other">%1$d crédits</item>
+    </plurals>
+
+    <!-- Écran 2 : ajouter un cours -->
+    <string name="add_title">Nouveau cours</string>
+    <string name="add_label_nom">Nom du cours</string>
+    <string name="add_label_credits">Crédits</string>
+    <string name="add_label_note">Note sur 20</string>
+    <string name="add_hint_nom">ex. Programmation mobile</string>
+    <string name="add_hint_credits">ex. 4</string>
+    <string name="add_hint_note">ex. 14,5</string>
+    <string name="add_erreur_nom">Le nom du cours est obligatoire</string>
+    <string name="add_erreur_credits">Indiquez un nombre de crédits supérieur à 0</string>
+    <string name="add_erreur_note">La note doit être comprise entre 0 et 20</string>
+    <string name="add_bouton_enregistrer">Enregistrer</string>
+    <string name="add_retour_description">Retour</string>
+
+    <!-- Écran 3 : confirmation de suppression -->
+    <string name="dialog_suppression_titre">Supprimer ce cours ?</string>
+    <string name="dialog_suppression_message">« %1$s » sera supprimé définitivement.</string>
+    <string name="dialog_bouton_supprimer">Supprimer</string>
+
+    <!-- Commun à plusieurs écrans -->
+    <string name="common_annuler">Annuler</string>
 </resources>
