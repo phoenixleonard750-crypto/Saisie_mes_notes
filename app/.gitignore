@@ -1,1 +1,5 @@
 /build
+# APK générés et clés de signature : jamais dans le dépôt
+/release/
+*.jks
+*.keystore
