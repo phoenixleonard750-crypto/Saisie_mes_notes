@@ -33,8 +33,11 @@ le projet est réalisé en Android natif, avec Java et XML. L'architecture est M
 Les captures sont dans le dossier captures/ :
 
 - ecran_liste.jpeg : liste des cours et moyenne
+  ![Liste des cours](captures/ecran_liste.jpeg)
 - ecran_ajout.jpeg : formulaire d'ajout avec validation
+  ![Formulaire d'ajout](captures/ecran_ajout.jpeg)
 - ecran_suppression.jpeg : confirmation de suppression
+  ![Confirmation de suppression](captures/ecran_suppression.jpeg)
 
 ## Tests
 
