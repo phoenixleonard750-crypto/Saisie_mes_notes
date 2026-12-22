@@ -1,4 +1,4 @@
-package com.example.saisie_mes_notes;
+package com.example.saisie_mes_notes.views;
 
 import android.content.DialogInterface;
 import android.content.Intent;
@@ -18,12 +18,11 @@ import androidx.core.view.WindowInsetsCompat;
 import androidx.lifecycle.Observer;
 import androidx.lifecycle.ViewModelProvider;
 
+import com.example.saisie_mes_notes.R;
 import com.example.saisie_mes_notes.models.Course;
 import com.example.saisie_mes_notes.models.GradeCalculator;
 import com.example.saisie_mes_notes.models.Mention;
 import com.example.saisie_mes_notes.viewmodels.CourseViewModel;
-import com.example.saisie_mes_notes.views.CourseAdapter;
-import com.example.saisie_mes_notes.views.Formatage;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 
 import java.util.List;

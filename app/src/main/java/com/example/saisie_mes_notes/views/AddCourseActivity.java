@@ -1,4 +1,4 @@
-package com.example.saisie_mes_notes;
+package com.example.saisie_mes_notes.views;
 
 import android.os.Bundle;
 import android.view.View;
@@ -6,6 +6,7 @@ import android.view.View;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.lifecycle.ViewModelProvider;
 
+import com.example.saisie_mes_notes.R;
 import com.example.saisie_mes_notes.models.CourseValidator;
 import com.example.saisie_mes_notes.viewmodels.CourseViewModel;
 import com.google.android.material.appbar.MaterialToolbar;
